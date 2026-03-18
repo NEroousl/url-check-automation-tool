@@ -1,4 +1,4 @@
-# 🚀 AI-Powered Link Checker & Excel Report Generator
+# 🚀 Python based automated Link Checker & Excel Report Generator
 
 A professional Python automation tool that scans websites, verifies internal and external links, and generates detailed Excel reports. It is ideal for web developers, SEO specialists, and QA engineers who need to quickly identify broken links (for example, 404 pages).
 
